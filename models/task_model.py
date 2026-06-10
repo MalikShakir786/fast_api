@@ -10,10 +10,9 @@ class Task(BaseModel):
     created_at: datetime
     is_done: bool
     
-    # def __init__(self, id: int, title: str, description: str, priority: Priority, created_at: datetime):
-    #     self.id = id
-    #     self.title = title
-    #     self.description = description
-    #     self.priority = priority
-    #     self.created_at = created_at
-        
+class TaskCreate(BaseModel):
+    title: str
+    description: str
+    priority: int
+    created_at: datetime
+    is_done: bool = False
